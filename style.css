@@ -1,0 +1,56 @@
+   
+   
+   sectionlinks{background-color:rgb(82, 104, 30);
+    color: black;
+    text-align:center;
+    padding:10px;
+    margin:0px;
+    border-radius:8px;
+}
+
+    body{
+        background-color:rgba(15, 89, 22, 0.765);
+        color:black;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding:20px; 
+    margin:0px;}
+    h1{
+        color:black;
+        font-size: 50px;
+        text-align: center;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    h2{
+        color:rgba(222, 205, 168, 0.861);
+        font-size: 30px;
+    }
+    a{
+        text-align: center;
+    color:yellowgreen;
+    text-decoration:none;
+}
+a:hover{
+    color:whitesmoke;
+    text-decoration:under-line;
+}
+.butterwort-img{float:right;margin:80px;
+padding:2px;
+border-radius:6px;
+box-shadow: 4px 4px 4px black}
+.glanduligera-img{float:right; margin:20px;
+padding:2px;
+border-radius:6px;
+box-shadow: 4px 4px 4px black}
+.sundew-img{float:left;margin:20px;
+padding:0px;
+border-radius:50px;
+border-color: black;
+box-shadow: 4px 4px 4px black}
+
+.home-img{float:left; 
+    border-radius: 50px;
+    padding:10px
+}
+.home-sundew-img{float:right;
+border-radius: 50px;
+}
